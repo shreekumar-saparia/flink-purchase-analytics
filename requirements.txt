@@ -1,0 +1,8 @@
+# Kafka client for Python (maintained fork, works with Python 3.12+)
+kafka-python-ng==2.2.2
+# WebSocket client for real-time data streams
+websocket-client==1.8.0
+# Provides distutils for pemja build
+setuptools
+# Flink Python API (requires Java 11, supports Python 3.12)
+apache-flink==1.18.0
