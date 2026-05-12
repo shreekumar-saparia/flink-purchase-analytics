@@ -32,20 +32,8 @@ Kafka (purchases topic)
 
 ---
 
-## Step 1 — Download connector JARs
 
-Flink needs three JARs to talk to Kafka and Postgres. Run once:
-
-```bash
-chmod +x download_connectors.sh
-./download_connectors.sh
-```
-
-This downloads ~25 MB to `./connectors/`.
-
----
-
-## Step 2 — Start the stack
+## Step 1 — Start the stack
 
 ```bash
 cd docker/
@@ -69,7 +57,7 @@ All services should show `healthy` or `running`.
 
 ---
 
-## Step 3 — Submit the PyFlink job
+## Step 2 — Submit the PyFlink job
 execute below command inside jobmanager container
 ```bash 
 flink run \
@@ -89,7 +77,7 @@ Job has been submitted with JobID abc123...
 
 ---
 
-## Step 4 — Watch it run
+## Step 3 — Watch it run
 
 ### Flink Web UI
 Open http://localhost:8081 — you'll see:
@@ -126,7 +114,7 @@ LIMIT 20;
 
 ---
 
-## Step 5 — Simulate a failure and recovery
+## Step 4 — Simulate a failure and recovery
 
 ```bash
 # Kill a TaskManager
